@@ -4,7 +4,7 @@
 
 ## General usage
 
-If the submodule folder is exposed by your editor, don't edit files in the folder directly: commit to the `documentation-0` repositories' directory, then create a new commit the the parent repository (e.g. `code-0`) pointing to the specific (usually latest, or `HEAD`) revision of the `documentation-0` repository.
+If the submodule folder is exposed by your editor, don't edit files in the folder directly: commit from the directory in which you have cloned the `documentation-0.wiki` directory, then create a new commit the the parent repository (e.g. `code-0`) pointing to the specific (usually latest, or `HEAD`) revision of the `documentation-0` repository.
 
 ## Using VS Code
 
